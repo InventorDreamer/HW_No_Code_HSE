@@ -13,7 +13,4 @@
 > После напиши возникли ли какие-то сложности при оформлении
 
 ## Ответы и скриншоты
-
-
-### P05 · Футболка S, 5 шт.
 https://github.com/InventorDreamer/HW_No_Code_HSE/tree/main/hw3/study/screens
