@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кампус · QR-код для получения мерча · ДЗ №3</title>
+<style>
+@page {size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#e8ede8;color:#1c342e;font:14px/1.38 Inter,Arial,sans-serif}
+article{width:min(100%,210mm);min-height:296mm;margin:20px auto;background:#fff;padding:11.5mm 14mm 9.5mm;display:flex;flex-direction:column}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header{border-top:4px solid #146047;padding-top:12px;padding-bottom:15px;letter-spacing:.25px;font-size:12px;color:#51665e}
+header strong{letter-spacing:1.55px;font-size:12.5px;text-transform:uppercase;color:#155a43}
+h1,h2,p{margin:0}
+h1{font-size:32px;line-height:1.18;letter-spacing:-1.2px;font-weight:720;color:#113e32}
+h2{font-weight:680;letter-spacing:-.25px;font-size:18px;line-height:1.22;color:#133e32;margin:0 0 7px}
+a{color:#08583e;text-decoration:underline;text-underline-offset:2.5px;text-decoration-color:#8fb1a5}
+nav,footer{font-size:12.3px;font-weight:550}
+nav {display:flex;gap:21px;flex-wrap:wrap;margin:11px 0 0}
+.result{display:flex;align-items:center;gap:21px;background:#e8f4eb;padding:15px 19px;margin:20px 0 0;border-radius:8px}
+.result .n{color:#105940;font-size:34px;font-weight:750;line-height:1.1;white-space:nowrap;letter-spacing:-1.1px}
+.result p{border-left:1px solid #b6d2be;padding-left:19px;font-size:13.6px}
+.result strong{color:#153f30}
+section{margin-top:17px}
+p+p{margin-top:6px}
+small{font-size:12.5px;color:#435e53}
+table{width:100%;margin:11px 0 9px;border-collapse:collapse;font-size:13px;text-align:left;line-height:1.28}
+th{background:#f0f4f0;font-weight:640;color:#405b50;font-size:12px}
+td,th{padding:6px 8px;border-bottom:1px solid #dde7e0}
+td:first-child{width:57px;font-weight:600}
+td:nth-child(2){width:146px}
+td:nth-child(3){width:51px;color:#155d44;font-weight:600}
+.note{font-size:13px;color:#345449}
+.next{border-top:1px solid #d5e0d9;padding-top:15px}
+.meta{color:#3f5b50;font-size:12.7px;line-height:1.4;margin-top:12px}
+footer{padding-top:10px;border-top:1px solid #b7ccc0;color:#52695f;gap:18px;font-size:11.5px}
+.space{flex:1;min-height:16px}
+@media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}article{width:210mm;margin:0;box-shadow:none}}
+@media screen and (max-width:680px){
+article{padding:20px 14px;margin:0;min-height:100vh}
+h1{font-size:26px}header{font-size:11px;gap:8px}header strong{font-size:10px}
+nav{column-gap:13px;row-gap:7px}.result{padding:12px;gap:12px}.result .n{font-size:24px}.result p{padding-left:12px;font-size:12px}
+td,th{padding:6px 4px;font-size:12px}td:nth-child(2){width:30%}td:first-child,td:nth-child(3){width:35px}
+footer{font-size:10px}}
+</style>
+</head>
+<body>
+<article>
+<header><strong>Кампус　/　ДЗ №3</strong><span>Даниил Сергеев　·　Индивидуальный проект</span></header>
+<h1>QR-код для получения мерча</h1>
+<nav>
+<a href="https://unrivaled-brigadeiros-324587.netlify.app/">Магазин</a>
+<a href="https://github.com/InventorDreamer/HW_No_Code_HSE">GitHub</a>
+<a href="../evidence/journal.json">Журнал запуска</a>
+<a href="PLAN.md">План проверки</a>
+<a href="CHAT_TESTS.md">Скриншоты и отзывы</a>
+</nav>
+<div class="result"><div class="n">5 из 5</div><p><strong>Все участники прислали скриншот с QR-кодом заказа.</strong><br>По переписке нельзя установить, сколько времени занял поиск кода.</p></div>
+<section>
+<h2>Как работает выдача кода</h2>
+<p>Магазин сохраняет заказ в браузере. По кнопке «Показать QR-код» он передаёт номер в QRServer, проверяет ответ и сохраняет код для самовывоза из главного корпуса.</p>
+<p><strong>Проверка интеграции.</strong> Для худи M за 3 900 ₽ получен PNG с HTTP 200. Сканер прочитал <b>CAMPUS-64973371</b>. Повторный показ без сети не вызвал нового запроса. Для термокружки № CB9D3ABE первый запрос без сети завершился ошибкой. После восстановления связи повтор вернул QR-код того же заказа.</p>
+</section>
+<section>
+<h2>Что проверяли и как прошёл тест</h2>
+<p><strong>Гипотеза.</strong> Не менее 4 из 5 студентов с первой попытки без подсказок за 90 секунд оформят один заказ на одно худи M и откроют его QR-код.</p>
+<p>В Telegram я попросил заказать любой товар, подтвердить заказ, найти то, что нужно при получении, и рассказать о сложностях. В качестве примера упомянул WB и Ozon.</p>
+<table>
+<thead><tr><th>Код</th><th>Заказ</th><th>QR</th><th>Обратная связь</th></tr></thead>
+<tbody>
+<tr><td><a href="screenshots/P01.png">P01</a></td><td>Худи XL × 1</td><td>Да</td><td>Сайт загрузился не сразу. Дальше всё было понятно.</td></tr>
+<tr><td><a href="screenshots/P02.png">P02</a></td><td>Термокружка × 1</td><td>Да</td><td>Сложностей не возникло.</td></tr>
+<tr><td><a href="screenshots/P03.png">P03</a></td><td>Футболка XL × 5</td><td>Да</td><td>Оформление показалось интуитивно понятным.</td></tr>
+<tr><td><a href="screenshots/P04.png">P04</a></td><td>Футболка L × 1</td><td>Да</td><td>Хочется открывать фотографии на весь экран.</td></tr>
+<tr><td><a href="screenshots/P05.png">P05</a></td><td>Футболка S × 5</td><td>Да</td><td>Не хватило информации о составе ткани.</td></tr>
+</tbody>
+</table>
+<p class="note">Три человека выбрали одну штуку, двое — по пять. Просьбу заказать «один любой товар» можно было понять как выбор одной модели. Нажмите на код участника, чтобы открыть переписку.</p>
+</section>
+<section class="next">
+<h2>Вывод и следующий шаг</h2>
+<p>Все пятеро нашли код, но порог «4 из 5 за 90 секунд» остаётся непроверенным. Участники выбирали любой товар. Время, число попыток и подсказки я не фиксировал. Вывод ограничен этой группой.</p>
+<p>Проверю скорость загрузки, добавлю увеличение фото и сведения о составе. Затем дам пяти новым студентам одинаковое задание с худи M и включу таймер.</p>
+<div class="meta"><p><b>Затраты.</b> Покупка ключа API не потребовалась. Общее время и расходы на проверку не фиксировались.</p>
+<p><b>Вклад.</b> Я выбрал сценарий, разместил сайт, разослал задание и собрал отзывы. ChatGPT и Codex помогли с кодом, техническими проверками и оформлением результатов.</p></div>
+</section>
+<div class="space"></div>
+<footer><span>Нейросети и no-code разработка</span><span>Интеграция и проверка гипотезы　·　1 / 1</span></footer>
+</article>
+</body></html>

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "64973371-a7d8-4514-a7c9-8e6286529691",
+    "catalog_view": 1797784648722,
+    "sku": "hoodie",
+    "size": "M",
+    "qty": 1,
+    "point": "Главный корпус",
+    "stage": "done",
+    "price": 3900,
+    "revision": 2,
+    "checkout_start": 1797784648914,
+    "order_created": 1797784649114,
+    "qrLog": [
+      {
+        "at": 1797784649265,
+        "event": "request",
+        "result": "QRServer"
+      },
+      {
+        "at": 1797784652380,
+        "event": "ready",
+        "result": "HTTP 200 · PNG 260 × 260"
+      },
+      {
+        "at": 1797784652947,
+        "event": "cache_hit",
+        "result": "Из памяти браузера"
+      }
+    ]
+  },
+  {
+    "id": "cb9d3abe-1453-4485-9e01-81c81b8e8fa3",
+    "catalog_view": 1797784653233,
+    "sku": "cup",
+    "size": null,
+    "qty": 1,
+    "point": "Главный корпус",
+    "stage": "done",
+    "price": 1490,
+    "revision": 2,
+    "checkout_start": 1797784653382,
+    "order_created": 1797784653463,
+    "qrLog": [
+      {
+        "at": 1797784653531,
+        "event": "request",
+        "result": "QRServer"
+      },
+      {
+        "at": 1797784653533,
+        "event": "error",
+        "result": "Ошибка сети"
+      },
+      {
+        "at": 1797784653648,
+        "event": "request",
+        "result": "QRServer"
+      },
+      {
+        "at": 1797784653829,
+        "event": "ready",
+        "result": "HTTP 200 · PNG 260 × 260"
+      }
+    ]
+  }
+]
